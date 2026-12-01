@@ -101,8 +101,8 @@ I invite you to learn more about me and my work at [brandonargel.com](https://br
 <!--RECENT_ACTIVITY:start-->
 1. ⬆️ Pushed undefined commit(s) to [BrandonArgel/capwise](https://github.com/BrandonArgel/capwise)<br>
 2. ⬆️ Pushed undefined commit(s) to [BrandonArgel/capwise](https://github.com/BrandonArgel/capwise)<br>
-3. ⭐ Starred [BrandonArgel/node-javascript](https://github.com/BrandonArgel/node-javascript)<br>
-4. ⬆️ Pushed undefined commit(s) to [BrandonArgel/portfolio](https://github.com/BrandonArgel/portfolio)<br>
+3. ⬆️ Pushed undefined commit(s) to [BrandonArgel/capwise](https://github.com/BrandonArgel/capwise)<br>
+4. ⭐ Starred [BrandonArgel/node-javascript](https://github.com/BrandonArgel/node-javascript)<br>
 5. ⬆️ Pushed undefined commit(s) to [BrandonArgel/portfolio](https://github.com/BrandonArgel/portfolio)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update--
